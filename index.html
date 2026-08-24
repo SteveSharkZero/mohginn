@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="一個以潑墨山水為題的捲動式 iPhone 快門 Hero 體驗。"
+    />
+    <meta name="theme-color" content="#e8e0d1" />
+    <title>一瞬入山水</title>
+  </head>
+  <body class="is-loop-mode">
+    <main>
+      <section class="hero" id="hero" aria-label="潑墨山水快門互動">
+        <div class="hero__stage">
+          <div class="ambient-landscape" aria-hidden="true"></div>
+          <div class="ink-wash ink-wash--one" aria-hidden="true"></div>
+          <div class="ink-wash ink-wash--two" aria-hidden="true"></div>
+          <div class="paper-grain" aria-hidden="true"></div>
+
+          <header class="masthead">
+            <a class="brand" href="#hero" aria-label="墨光首頁">
+              <span class="brand__seal" aria-hidden="true">墨</span>
+              <span class="brand__text">MÒ GUĀNG<br />VISUAL STUDY</span>
+            </a>
+            <p class="masthead__edition">FIELD NOTE · 08 / 24</p>
+          </header>
+
+          <div class="mode-switch" role="tablist" aria-label="選擇捲動模式">
+            <button type="button" role="tab" aria-selected="false" data-mode="capture">
+              <span>01</span> 快門
+            </button>
+            <button class="is-active" type="button" role="tab" aria-selected="true" data-mode="loop">
+              <span>02</span> 無限長卷
+            </button>
+          </div>
+
+          <nav class="scene-nav" aria-label="選擇潑墨場景">
+            <div class="scene-nav__heading">
+              <span>SCENE ARCHIVE</span>
+              <span id="scene-total">11 STUDIES</span>
+            </div>
+            <div class="scene-nav__current" aria-live="polite" aria-atomic="true">
+              <span id="scene-index">01 / 11</span>
+              <strong id="scene-name">湖山晨光</strong>
+            </div>
+            <div class="scene-nav__rail" role="tablist" aria-label="十一個場景">
+              <button class="scene-tab is-active" type="button" role="tab" aria-selected="true" data-scene="0">
+                <span>01</span><i></i><em>湖山</em>
+              </button>
+              <button class="scene-tab" type="button" role="tab" aria-selected="false" data-scene="1">
+                <span>02</span><i></i><em>雪嶺</em>
+              </button>
+              <button class="scene-tab" type="button" role="tab" aria-selected="false" data-scene="2">
+                <span>03</span><i></i><em>竹雨</em>
+              </button>
+              <button class="scene-tab" type="button" role="tab" aria-selected="false" data-scene="3">
+                <span>04</span><i></i><em>沙海</em>
+              </button>
+              <button class="scene-tab" type="button" role="tab" aria-selected="false" data-scene="4">
+                <span>05</span><i></i><em>海崖</em>
+              </button>
+              <button class="scene-tab" type="button" role="tab" aria-selected="false" data-scene="5">
+                <span>06</span><i></i><em>楓谷</em>
+              </button>
+              <button class="scene-tab" type="button" role="tab" aria-selected="false" data-scene="6">
+                <span>07</span><i></i><em>月瀑</em>
+              </button>
+              <button class="scene-tab" type="button" role="tab" aria-selected="false" data-scene="7">
+                <span>08</span><i></i><em>春畦</em>
+              </button>
+              <button class="scene-tab" type="button" role="tab" aria-selected="false" data-scene="8">
+                <span>09</span><i></i><em>蓮池</em>
+              </button>
+              <button class="scene-tab" type="button" role="tab" aria-selected="false" data-scene="9">
+                <span>10</span><i></i><em>雲寺</em>
+              </button>
+              <button class="scene-tab" type="button" role="tab" aria-selected="false" data-scene="10">
+                <span>11</span><i></i><em>火島</em>
+              </button>
+            </div>
+            <div class="scene-nav__controls">
+              <button type="button" data-scene-direction="-1" aria-label="上一個場景">←</button>
+              <span>USE ← → KEYS</span>
+              <button type="button" data-scene-direction="1" aria-label="下一個場景">→</button>
+            </div>
+          </nav>
+
+          <div class="hero-copy">
+            <p class="eyebrow"><span></span> SHUTTER STUDY · 001</p>
+            <h1>
+              <span>一瞬</span>
+              <span class="hero-copy__accent">入山水</span>
+            </h1>
+            <p class="hero-copy__body">
+              墨色未乾，光已落下。<br />向下捲動，留住這一幀。
+            </p>
+          </div>
+
+          <div class="loop-gallery" aria-hidden="true">
+            <div class="loop-track" id="loop-track"></div>
+            <div class="loop-gallery__axis" aria-hidden="true"><i></i></div>
+          </div>
+
+          <div class="loop-copy" aria-live="polite" aria-atomic="true">
+            <p class="loop-copy__eyebrow">
+              <span id="loop-index">01 / 11</span>
+              <i></i>
+              <span id="loop-code">HUSHAN · 06:42</span>
+            </p>
+            <div class="loop-copy__title-row">
+              <h2 id="loop-name">湖山晨光</h2>
+              <p id="loop-quote">山色有無中</p>
+            </div>
+            <p class="loop-copy__statement" id="loop-statement">
+              光落下的地方，<br />就是山水。
+            </p>
+          </div>
+
+          <div class="loop-cue" aria-hidden="true">
+            <span>MOUSE WHEEL</span>
+            <i></i>
+            <strong>∞</strong>
+          </div>
+
+          <div class="device-wrap" id="device-wrap">
+            <div class="device-shadow" aria-hidden="true"></div>
+            <div class="phone" id="phone" aria-label="iPhone 相機取景畫面">
+              <span class="phone__button phone__button--action" aria-hidden="true"></span>
+              <span class="phone__button phone__button--volume-up" aria-hidden="true"></span>
+              <span class="phone__button phone__button--volume-down" aria-hidden="true"></span>
+              <span class="phone__button phone__button--power" aria-hidden="true"></span>
+
+              <div class="phone__screen" id="phone-screen">
+                <div class="screen-after" aria-hidden="true">
+                  <div class="screen-after__image"></div>
+                  <div class="screen-after__veil"></div>
+                  <p class="screen-after__index">FRAME<br /><strong>001</strong></p>
+                  <div class="screen-after__copy">
+                    <span>CAPTURED IN LIGHT</span>
+                    <strong>山色有無中</strong>
+                  </div>
+                </div>
+
+                <div class="camera-ui" aria-hidden="true">
+                  <div class="camera-ui__top">
+                    <span class="camera-ui__flash">ϟ</span>
+                    <span class="camera-ui__raw">RAW</span>
+                    <span class="camera-ui__menu">•••</span>
+                  </div>
+                  <div class="focus-mark"><i></i><i></i><i></i><i></i></div>
+                  <div class="camera-ui__level"><span></span></div>
+                  <div class="camera-ui__bottom">
+                    <span>0.5</span><strong>1×</strong><span>2</span>
+                  </div>
+                </div>
+
+                <div class="dynamic-island" aria-hidden="true">
+                  <span></span>
+                </div>
+                <div class="home-indicator" aria-hidden="true"></div>
+              </div>
+            </div>
+          </div>
+
+          <figure class="capture-card" id="capture-card" aria-label="潑墨山水照片">
+            <img
+              id="capture-image"
+              src="/ink-landscape.webp"
+              alt="晨光中的潑墨山巒與湖面"
+            />
+            <figcaption>
+              <span>HUSHAN · 06:42</span>
+              <span>FRAME 001</span>
+            </figcaption>
+          </figure>
+
+          <div class="shutter-flash" id="shutter-flash" aria-hidden="true"></div>
+          <div class="shutter-vignette" aria-hidden="true"></div>
+
+          <div class="capture-meta" aria-hidden="true">
+            <span>FRAME 001</span>
+            <strong>光落下的地方，<br />就是山水。</strong>
+          </div>
+
+          <div class="scroll-cue" aria-hidden="true">
+            <span class="scroll-cue__label">SCROLL TO CAPTURE</span>
+            <span class="scroll-cue__track"><i></i></span>
+            <span class="scroll-cue__count">01</span>
+          </div>
+
+          <p class="orientation-note" role="status">請將裝置轉為直向瀏覽</p>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
