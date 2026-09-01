@@ -1,0 +1,7 @@
+interface:
+  display_name: "既有圖片水平捲動"
+  short_description: "將既有圖片依原順序製作成 GSAP 水平捲動段落"
+  default_prompt: "Use $horizontal-image-scroll to turn my existing images into an ordered pinned horizontal scroll section without generating or editing the images."
+
+policy:
+  allow_implicit_invocation: true

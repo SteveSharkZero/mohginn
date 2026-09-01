@@ -1,0 +1,7 @@
+interface:
+  display_name: "墨境無涯完整復刻 Hero"
+  short_description: "從空白專案完整復刻潑墨山水 iPhone 雙模式 Hero"
+  default_prompt: "Use $build-ink-scroll-iphone-hero to completely reproduce this Hero from scratch and prove asset, behavior, responsive, and rendered parity."
+
+policy:
+  allow_implicit_invocation: true
